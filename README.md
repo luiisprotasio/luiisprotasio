@@ -19,6 +19,7 @@
 
 - 🎓 Studying **Computational Mathematics** at UFMG (*Federal University of Minas Gerais*).
 - 💡 Passionate about **Software Engineering, Competitive Programming, Machine Learning**, and applying mathematical modeling to complex real-world problems.
+- 🛠️ Currently focused on **AI applications in Software Engineering**, boosting speed and accuracy across software development pipelines.
 - 🚀 Currently working as a **Tech Lead at iJunior UFMG**, focusing on Web Development.
 - 🎯 Long-term goal: Transitioning and deepening my expertise toward **Machine Learning & Artificial Intelligence**.
 - 💬 Ask me about: Maths, System Design, Logics and Gaming!
@@ -29,17 +30,23 @@
 ## 🛠️ Tech Stack & Skills
 
 ### **Languages & Core**
+#### **Main**
 <p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TS" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python (Learning)" />
 </p>
 
+#### **Alt**
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
+
 ### **Web & Backend Development**
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="expo" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/hono-%23E36002.svg?style=for-the-badge&logo=hono&logoColor=white" alt ="Hono"/>
@@ -60,6 +67,7 @@
 ## 🚀 Featured Projects
 
 > *Currently working on exciting open-source and personal projects. Stay tuned for upcoming releases!*
+- **Building Scrum-focused skills for AI agents to boost efficiency for Product Owners.**
 
 <!-- 
 | Project | Description | Tech Stack | Link |
