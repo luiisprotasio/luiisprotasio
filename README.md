@@ -61,6 +61,24 @@
  <img src="https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="Github Actions" />
 </p>
 
+### **AI Stack**
+#### CLI & Coding Agents
+
+<p>
+  <img src="https://img.shields.io/badge/Antigravity-181717?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="./assets/codex.svg" alt="Codex CLI" />
+</p>
+
+#### Agent Orchestration & Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google SDK" />
+  <a href="https://github.com/luiisprotasio/index" target="_blank">
+    <img src="https://img.shields.io/badge/Skills_Dump-luiisprotasio%2Findex-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Skills Dump" />
+  </a>
+</p>
+
 ---
 
 <!-- PROJETOS EM DESTAQUE -->
